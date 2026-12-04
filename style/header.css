@@ -1,0 +1,28 @@
+.header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    gap: 0.45rem;
+
+    margin-top:  1.56rem ;
+  
+    img {
+       height: 1.45rem;
+    }
+
+    & h1 {
+
+        font-weight: 700;
+        font-size: 1.9rem;
+        line-height: 2.5rem;
+
+        color: var(--content-primary);
+    }
+}
+
+@media (max-width: 678px) {
+        .header {
+        display: none;
+       }
+}

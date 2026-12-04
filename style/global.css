@@ -1,0 +1,35 @@
+*,
+::before,::after {
+    box-sizing: border-box;
+}
+
+* {
+    margin: 0;  
+    padding: 0;  
+    font: inherit;
+
+    font-family: var(--font-family);
+    
+
+}
+
+:root {
+    --background-primary: #F4F5FB;
+    --background-secondary: #FFFFFF;
+    --color-brand: #CA3884; 
+    --color-brand-hover: #A52C6B;
+    --color-danger: #C93847;
+
+    --content-primary: #080B12;
+    --content-secondary:   #374151;
+    --content-tertiary: #9CA3AF;
+
+    --border-primary: #D1D5DB;
+    --border-hover: #B9C2D0; 
+    
+    --font-family: "Inter", sans-serif;
+}
+
+body {
+    background-color: var(--background-primary);
+}

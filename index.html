@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style/index.css">
+
+    <title>Lista de Compras</title>
+</head>
+<body>
+    <header class="header">
+        <img src="./assets/icons/logo.png" alt="">
+        <h1>quicklist</h1>
+    </header>
+
+    <div class="container">
+        <section class="topo-lista">
+            <a href="#" class="btn-voltar">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none"
+                     stroke="currentColor" stroke-width="2"
+                     stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M19 12H5" />
+                    <path d="M12 19l-7-7 7-7" />
+                </svg>
+                <span>Voltar</span>
+            </a>
+
+            <h2>Compras da semana</h2>
+        </section>
+
+        <form class="item-form">
+            <input  type="text"
+                   placeholder="Adicione um novo item"
+                   aria-label="Adicione um novo item" />
+
+            <button type="submit" class="btn-adicionar">
+                Adicionar Item
+            </button>
+        </form>
+
+        <ul class="card-list hide">
+         
+          </ul>
+          
+          <section class="alert hide" role="alert">
+    <img src="./assets/icons/warning-circle-filled.png" alt="">
+    <p>O item foi removido da lista</p>
+
+    <button type="button" class="btn-fechar" aria-label="Fechar aviso">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none"
+             stroke="currentColor" stroke-width="2"
+             stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 6L6 18" />
+            <path d="M6 6l12 12" />
+        </svg>
+    </button>
+</section>
+    </div>
+
+    <script src="./script.js"></script>
+</body>
+</html>
